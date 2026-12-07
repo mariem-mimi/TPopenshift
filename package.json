@@ -13,5 +13,13 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.3.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mariem-mimi/TPopenshift.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mariem-mimi/TPopenshift/issues"
+  },
+  "homepage": "https://github.com/mariem-mimi/TPopenshift#readme"
 }
